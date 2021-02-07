@@ -1,6 +1,6 @@
 # [](#usb-rubber-ducky-project-wiki)USB Rubber Ducky Project Wiki
 
-![Ducky](Home%20%C2%B7%20hak5darren_USB-Rubber-Ducky%20Wiki_files/687474703a2f2f7573627275626265726475636b792e636f6d2f696d6167.asc)
+![Ducky](Home%20%C2%B7%20ekojs_USB-Rubber-Ducky%20Wiki_files/687474703a2f2f7573627275626265726475636b792e636f6d2f696d6167.asc)
 
 # [](#about)About
 
@@ -18,8 +18,8 @@ The USB Rubber Ducky isn't your ordinary [HID (Human Interface Device)](http://e
 
 *   [Product Page at the HakShop](http://hakshop.com/products/usb-rubber-ducky)
 *   [Message Board at the Hak5 Forums](http://forums.hak5.org/index.php?showforum=56)
-*   [DuckyScript](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Duckyscript) - The Rubber Ducky Scripting Language
-*   [Payloads](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Payloads) -> * [My First Payload](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/My-first-payload)
-*   [Tutorials](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Tutorials) - How-To guides
-*   [Hardware](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Hardware)
-*   [Downloads](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Downloads) - Duckencoder and Firmware releases
+*   [DuckyScript](https://github.com/ekojs/USB-Rubber-Ducky/wiki/Duckyscript) - The Rubber Ducky Scripting Language
+*   [Payloads](https://github.com/ekojs/USB-Rubber-Ducky/wiki/Payloads) -> * [My First Payload](https://github.com/ekojs/USB-Rubber-Ducky/wiki/My-first-payload)
+*   [Tutorials](https://github.com/ekojs/USB-Rubber-Ducky/wiki/Tutorials) - How-To guides
+*   [Hardware](https://github.com/ekojs/USB-Rubber-Ducky/wiki/Hardware)
+*   [Downloads](https://github.com/ekojs/USB-Rubber-Ducky/wiki/Downloads) - Duckencoder and Firmware releases

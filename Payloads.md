@@ -1,5 +1,5 @@
 * [Payload - Wifi Password Grabber](https://github.com/axel05869/Wifi-Grab)
-* [Payload - WIN10 Disable Windows Defender](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Payload---WIN10-Disable-Windows-Defender)
+* [Payload - WIN10 Disable Windows Defender](https://github.com/ekojs/USB-Rubber-Ducky/wiki/Payload---WIN10-Disable-Windows-Defender)
 * [[Payload - Non-Malicious Auto Defacer]]
 * [[Payload - Open Webpage, Any Platform]]
 * [[Payload - Lock Your Computer Message]]
@@ -28,7 +28,7 @@
 * [[Payload - RunEXE from SD]]
 * [[Payload - Run Java from SD]]
 * [Payload - OSX Inject an EggShell RAT payload](https://github.com/Spencer-Kornfeld/EggShell-Rubber-Ducky/blob/master/script.txt)
-* [Payload - OSX Sudo Passwords Grabber](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Linux-and-OSX-sudo-password-grabber)
+* [Payload - OSX Sudo Passwords Grabber](https://github.com/ekojs/USB-Rubber-Ducky/wiki/Linux-and-OSX-sudo-password-grabber)
 * [[Payload - OSX Root Backdoor]]
 * [[Payload - OSX User Backdoor]]
 * [[Payload - OSX Local DNS Poisoning]]
@@ -41,7 +41,7 @@
 * [[Payload - OS X Wget and Execute]]
 * [[Payload - OSX Passwordless SSH access (ssh keys)]]
 * [Payload - OSX Bella RAT Installation](https://github.com/killingit57/bella-usb-rubber-ducky)
-* [Payload - OSX Sudo for all users without password](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Payload---OSX-Sudo-for-all-users-without-password)
+* [Payload - OSX Sudo for all users without password](https://github.com/ekojs/USB-Rubber-Ducky/wiki/Payload---OSX-Sudo-for-all-users-without-password)
 * [[Payload - MrGray's Rubber Hacks]]
 * [[Payload - Copy File to Desktop]]
 * [[Payload - Youtube Roll]]
@@ -53,18 +53,18 @@
 * [[Payload - Android 5.x Lockscreen]]
 * [[Payload - Chrome Password Stealer]]
 * [[Payload - Website Lock]]
-* [Payload - Windows 10 : Download & Change Wallpaper](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Payload---Windows-10-:-Download-&-Change-Wallpaper)
-* [Payload - Windows 10 : Download & Change Wallpaper another version](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Payload---Windows-10-:-Download-&-Change-Wallpaper-another-version)
+* [Payload - Windows 10 : Download & Change Wallpaper](https://github.com/ekojs/USB-Rubber-Ducky/wiki/Payload---Windows-10-:-Download-&-Change-Wallpaper)
+* [Payload - Windows 10 : Download & Change Wallpaper another version](https://github.com/ekojs/USB-Rubber-Ducky/wiki/Payload---Windows-10-:-Download-&-Change-Wallpaper-another-version)
 * [[Payload - Windows 10 : Download and execute file with Powershell]]
 * [[Payload - Windows 10 : Disable windows defender]]
 * [[Payload - Windows 10 : Disable Windows Defender through powershell]]
 * [Payload - Windows 10 : Wifi, Chrome Dump & email results](https://github.com/cubidalsphere/Rubber-Ducky)
-* [Payload - Windows 7 : Logoff Prank](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Payload-:-Log-Off-Prank-(Windows-7))
-* [Payload - Netcat Reverse Shell](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Payload-Netcat-Reverse-Shell)
+* [Payload - Windows 7 : Logoff Prank](https://github.com/ekojs/USB-Rubber-Ducky/wiki/Payload-:-Log-Off-Prank-(Windows-7))
+* [Payload - Netcat Reverse Shell](https://github.com/ekojs/USB-Rubber-Ducky/wiki/Payload-Netcat-Reverse-Shell)
 * [[Payload - Fake Update screen]]
-* [Payload - Rickroll](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Payload---rickroll)
-* [Payload - Fast Meterpreter](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Payload--Fast-Meterpreter)
-* [Payload - Data-Exfiltration / Backdoor](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Payload---Data-Exfiltration---Backdoor)
+* [Payload - Rickroll](https://github.com/ekojs/USB-Rubber-Ducky/wiki/Payload---rickroll)
+* [Payload - Fast Meterpreter](https://github.com/ekojs/USB-Rubber-Ducky/wiki/Payload--Fast-Meterpreter)
+* [Payload - Data-Exfiltration / Backdoor](https://github.com/ekojs/USB-Rubber-Ducky/wiki/Payload---Data-Exfiltration---Backdoor)
 * [Payload - Stealthy-Rapid Meterpreter shell](https://github.com/547y4m/Payloads-for-USB-Rubber-Ducky) 
-* [Payload - Firefox Passwords Stealer](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Payload---Firefox-password-stealer)
+* [Payload - Firefox Passwords Stealer](https://github.com/ekojs/USB-Rubber-Ducky/wiki/Payload---Firefox-password-stealer)
 * UPDATED 2021 -> [Payload - Chrome Passwords to Gmail](https://github.com/nejcpirecnik/Chrome-Artemis)

@@ -1,4 +1,4 @@
-## Slightly improved version of [WiFi password grabber](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Payload---WiFi-password-grabber) by Siem
+## Slightly improved version of [WiFi password grabber](https://github.com/ekojs/USB-Rubber-Ducky/wiki/Payload---WiFi-password-grabber) by Siem
 
 ### Make sure to change "YOUREMAIL@gmail.com" with your G-Mail, and "YOURPASSWORD" with your password
 

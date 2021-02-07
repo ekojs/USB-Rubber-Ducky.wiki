@@ -110,7 +110,7 @@ Don't forget to get the ducky working again:
 kmichael500 wrote a small program in python to quickly and easily flash the USB Rubber Ducky
 
 * [https://code.google.com/p/ducky-flasher/ ducky-flasher]
-* [https://github.com/hak5darren/USB-Rubber-Ducky/blob/master/Flash/ducky-flasher1.0.zip ducky-flasher mirror]
+* [https://github.com/ekojs/USB-Rubber-Ducky/blob/master/Flash/ducky-flasher1.0.zip ducky-flasher mirror]
 * [https://forums.hak5.org/index.php?/topic/29281-release-ducky-flasher-v10/ ducky-flasher forum post]
 
 ===Contains Firmware Versions===
@@ -125,7 +125,7 @@ kmichael500 wrote a small program in python to quickly and easily flash the USB 
 Install dfu-programmer
  apt-get install dfu-programmer
 Download ducky-flasher
- wget https://github.com/hak5darren/USB-Rubber-Ducky/raw/master/Flash/ducky-flasher1.0.zip
+ wget https://github.com/ekojs/USB-Rubber-Ducky/raw/master/Flash/ducky-flasher1.0.zip
 Unzip ducky-flasher
  unzip ducky-flasher1.0.zip
 Setup and run Ducky-Flasher

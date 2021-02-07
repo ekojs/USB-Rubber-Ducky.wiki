@@ -1,4 +1,4 @@
-REM Info and source: https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Payload-Netcat-Reverse-Shell
+REM Info and source: https://github.com/ekojs/USB-Rubber-Ducky/wiki/Payload-Netcat-Reverse-Shell
 REM Title: Netcat Reverse Shell
 REM Author: Kanishk Singh
 REM Version: 1
